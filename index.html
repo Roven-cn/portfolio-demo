@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 提示词生成器 · Prompt Builder</title>
+  <style>
+    :root {
+      --blue: #1f4e79;
+      --accent: #2a5da8;
+      --dark: #1a2b3c;
+      --grey: #636e78;
+      --bg: #f4f7fa;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg); color: var(--dark); line-height: 1.6;
+      padding: 24px;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 24px; color: var(--blue); margin-bottom: 4px; }
+    .sub { color: var(--grey); font-size: 14px; margin-bottom: 20px; }
+    .panel {
+      background: #fff; border-radius: 14px; padding: 24px;
+      box-shadow: 0 2px 12px rgba(20,40,70,.06); margin-bottom: 18px;
+    }
+    label { display: block; font-weight: 600; margin: 14px 0 6px; font-size: 14px; }
+    select, input, textarea {
+      width: 100%; padding: 10px 12px; font-size: 14px;
+      border: 1px solid #d5dee8; border-radius: 8px; font-family: inherit;
+      background: #fff; color: var(--dark);
+    }
+    select:focus, input:focus, textarea:focus {
+      outline: none; border-color: var(--accent);
+    }
+    .btn {
+      background: var(--accent); color: #fff; border: none;
+      border-radius: 8px; padding: 11px 22px; font-size: 15px;
+      cursor: pointer; margin-top: 16px;
+    }
+    .btn:hover { background: #1f4e79; }
+    .out {
+      background: #0f1c2a; color: #d6e4f5; border-radius: 10px;
+      padding: 16px; font-size: 13px; white-space: pre-wrap;
+      min-height: 80px; margin-top: 8px;
+    }
+    .hint { color: var(--grey); font-size: 12px; margin-top: 6px; }
+    .copied { color: #1c8a5a; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>AI 提示词生成器</h1>
+    <p class="sub">一个练习 JavaScript 的小工具：按场景与需求，自动拼装一份结构化的 Prompt。</p>
+
+    <div class="panel">
+      <label for="role">① 角色设定</label>
+      <select id="role">
+        <option value="你是一名资深前端开发工程师">前端工程师</option>
+        <option value="你是一名严谨的代码审查专家">代码审查专家</option>
+        <option value="你是一名耐心的大学课程导师">课程导师</option>
+        <option value="你是一名擅长写作润色的编辑">写作润色</option>
+      </select>
+
+      <label for="task">② 任务描述</label>
+      <textarea id="task" rows="3" placeholder="例如：帮我写一个带增删功能的待办事项网页"></textarea>
+
+      <label for="constraint">③ 补充要求（选填）</label>
+      <input id="constraint" type="text" placeholder="例如：代码要加注释，结构清晰">
+
+      <button class="btn" id="buildBtn">生成 Prompt</button>
+
+      <label for="result">④ 生成结果（可复制）</label>
+      <div class="out" id="result">点击「生成 Prompt」后，结果会显示在这里。</div>
+      <p class="hint" id="hint"></p>
+    </div>
+
+    <p class="sub">提示：这是练习 DOM 操作与事件监听的小工具，结果复制后可直接粘贴给任意 AI 使用。</p>
+  </div>
+
+  <script>
+    // 页面元素
+    const role = document.getElementById('role');
+    const task = document.getElementById('task');
+    const constraint = document.getElementById('constraint');
+    const buildBtn = document.getElementById('buildBtn');
+    const result = document.getElementById('result');
+    const hint = document.getElementById('hint');
+
+    // 点击按钮：拼接 Prompt
+    buildBtn.addEventListener('click', function () {
+      const taskText = task.value.trim();
+      if (!taskText) {
+        result.textContent = '请先填写任务描述。';
+        hint.textContent = '';
+        return;
+      }
+
+      const parts = [];
+      parts.push(role.value);
+      parts.push('请完成以下任务：' + taskText);
+      if (constraint.value.trim()) {
+        parts.push('要求：' + constraint.value.trim());
+      }
+      parts.push('请给出可直接运行的代码，并附简要说明。');
+
+      result.textContent = parts.join('\n\n');
+      hint.textContent = '已生成 ' + (parts.length - 1) + ' 行内容，可全选复制。';
+    });
+
+    // 点击输出框自动全选，方便复制
+    result.addEventListener('click', function () {
+      const range = document.createRange();
+      range.selectNodeContents(result);
+      const sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      hint.textContent = '已全选，按 Ctrl+C 复制。';
+    });
+  </script>
+</body>
+</html>
