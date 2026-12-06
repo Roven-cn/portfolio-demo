@@ -5,49 +5,34 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>罗佳文 · 前端开发实习生</title>
   <style>
-    :root {
-      --blue: #1f4e79;
-      --dark: #1a2b3c;
-      --grey: #636e78;
-      --bg: #f4f7fa;
-      --card: #ffffff;
-    }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
-      background: var(--bg);
-      color: var(--dark);
-      line-height: 1.6;
-    }
-    .wrap { max-width: 860px; margin: 0 auto; padding: 40px 20px; }
-    .hero {
-      background: linear-gradient(135deg, #1f4e79, #2a5da8);
-      color: #fff; border-radius: 16px;
-      padding: 40px 32px; margin-bottom: 24px;
-    }
-    .hero h1 { font-size: 32px; letter-spacing: 1px; }
-    .hero p { margin-top: 8px; opacity: .92; }
-    .tag {
-      display: inline-block; background: rgba(255,255,255,.18);
-      border-radius: 999px; padding: 4px 14px;
-      margin: 14px 8px 0 0; font-size: 13px;
-    }
-    .card {
-      background: var(--card); border-radius: 14px;
-      padding: 24px; margin-bottom: 20px;
-      box-shadow: 0 2px 12px rgba(20,40,70,.06);
-    }
-    .card h2 {
-      font-size: 18px; color: var(--blue);
-      margin-bottom: 14px; padding-bottom: 8px;
-      border-bottom: 2px solid #e8eef5;
-    }
-    .grid { display: flex; flex-wrap: wrap; gap: 16px; }
-    .box { flex: 1 1 240px; }
-    .skill { display: inline-block; background: #eaf1f9; color: var(--blue);
-      border-radius: 8px; padding: 4px 12px; margin: 4px 6px 0 0; font-size: 13px; }
-    a { color: #2a5da8; text-decoration: none; }
-    .foot { text-align: center; color: var(--grey); font-size: 13px; margin-top: 8px; }
+    :root { --blue:#1f4e79; --dark:#1a2b3c; --grey:#636e78; --bg:#f4f7fa; }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+           background:var(--bg); color:var(--dark); line-height:1.6; }
+    .wrap { max-width:860px; margin:0 auto; padding:40px 20px; }
+    .hero { background:linear-gradient(135deg,#1f4e79,#2a5da8); color:#fff;
+            border-radius:16px; padding:36px 32px; margin-bottom:24px; }
+    .hero h1 { font-size:32px; letter-spacing:1px; }
+    .hero p { margin-top:8px; opacity:.92; }
+    .btn { display:inline-block; margin-top:18px; background:#fff; color:#1f4e79;
+           font-weight:700; text-decoration:none; padding:10px 22px; border-radius:999px; }
+    .tag { display:inline-block; background:rgba(255,255,255,.18); border-radius:999px;
+           padding:4px 14px; margin:14px 8px 0 0; font-size:13px; }
+    .card { background:#fff; border-radius:14px; padding:24px; margin-bottom:20px;
+            box-shadow:0 2px 12px rgba(20,40,70,.06); }
+    .card h2 { font-size:18px; color:var(--blue); margin-bottom:14px;
+               padding-bottom:8px; border-bottom:2px solid #e8eef5; }
+    .grid { display:flex; flex-wrap:wrap; gap:16px; }
+    .box { flex:1 1 240px; }
+    .skill { display:inline-block; background:#eaf1f9; color:var(--blue);
+             border-radius:8px; padding:4px 12px; margin:4px 6px 0 0; font-size:13px; }
+    a { color:#2a5da8; }
+    .proj { display:block; text-decoration:none; color:inherit; border:1px solid #e2eaf3;
+            border-radius:10px; padding:14px 16px; margin-bottom:12px; background:#fbfdff; }
+    .proj:hover { border-color:#2a5da8; background:#f2f7fd; }
+    .proj b { color:var(--blue); }
+    .go { float:right; color:#2a5da8; font-weight:700; }
+    .foot { text-align:center; color:var(--grey); font-size:13px; margin-top:8px; }
   </style>
 </head>
 <body>
@@ -62,11 +47,31 @@
         <span class="tag">AI 辅助开发</span>
         <span class="tag">Prompt Engineering</span>
       </div>
+      <br>
+      <a class="btn" href="./prompt-builder/">查看交互 Demo · AI 提示词生成器 →</a>
     </header>
 
     <section class="card">
       <h2>关于我</h2>
       <p>电气工程及其自动化专业本科生，系统修读 C、Java。擅长用 AI 智能体完成「需求拆解 → Prompt 编写 → 代码生成与纠错 → 结果验证」的完整协作流程，正在向专业前端开发工程师方向持续进阶。</p>
+    </section>
+
+    <section class="card">
+      <h2>实践项目</h2>
+      <a class="proj" href="./prompt-builder/">
+        <span class="go">进入 →</span>
+        <b>AI 提示词生成器</b><br>
+        交互式前端小工具，按场景与需求动态生成结构化 Prompt；练习 JavaScript 事件监听与 DOM 操作。
+      </a>
+      <a class="proj" href="./">
+        <span class="go">当前页</span>
+        <b>个人主页</b><br>
+        响应式个人介绍页；练习 HTML 语义化与 CSS 布局（Flex 布局、渐变、媒体查询）。
+      </a>
+      <div class="proj" style="cursor:default;">
+        <b>闲鱼数字商品经营</b><br>
+        独立运营两年，营业额 3 万+，运用 AI 辅助文案撰写与客服应答。
+      </div>
     </section>
 
     <section class="card">
@@ -78,21 +83,12 @@
           <span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span>
         </div>
         <div class="box">
-          <h3 style="color:#1f4e79; font-size:15px; margin-bottom:8px;">工具 & AI</h3>
+          <h3 style="color:#1f4e79; font-size:15px; margin-bottom:8px;">工具 &amp; AI</h3>
           <span class="skill">Git</span><span class="skill">VS Code</span>
           <span class="skill">DeepSeek</span><span class="skill">Copilot</span>
           <span class="skill">Cursor</span>
         </div>
       </div>
-    </section>
-
-    <section class="card">
-      <h2>实践项目</h2>
-      <ul style="padding-left: 20px;">
-        <li><a href="./prompt-builder/"><strong>AI 提示词生成器</strong></a> —— 一个交互式前端小工具，按场景与需求动态生成结构化 Prompt，练习 JavaScript 事件与 DOM 操作。<span style="color:#1f4e79;">（点击进入 →）</span></li>
-        <li><strong>个人主页</strong> —— 响应式个人介绍页，练习 HTML 语义化与 CSS 布局。</li>
-        <li><strong>闲鱼数字商品经营</strong> —— 独立运营两年，营业额 3 万+，运用 AI 辅助文案与客服。</li>
-      </ul>
     </section>
 
     <section class="card">
