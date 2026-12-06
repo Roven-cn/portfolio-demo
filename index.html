@@ -1,106 +1,58 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>罗佳文 · 前端开发实习生</title>
-  <style>
-    :root {
-      --blue: #1f4e79;
-      --dark: #1a2b3c;
-      --grey: #636e78;
-      --bg: #f4f7fa;
-      --card: #ffffff;
-    }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
-      background: var(--bg);
-      color: var(--dark);
-      line-height: 1.6;
-    }
-    .wrap { max-width: 860px; margin: 0 auto; padding: 40px 20px; }
-    .hero {
-      background: linear-gradient(135deg, #1f4e79, #2a5da8);
-      color: #fff; border-radius: 16px;
-      padding: 40px 32px; margin-bottom: 24px;
-    }
-    .hero h1 { font-size: 32px; letter-spacing: 1px; }
-    .hero p { margin-top: 8px; opacity: .92; }
-    .tag {
-      display: inline-block; background: rgba(255,255,255,.18);
-      border-radius: 999px; padding: 4px 14px;
-      margin: 14px 8px 0 0; font-size: 13px;
-    }
-    .card {
-      background: var(--card); border-radius: 14px;
-      padding: 24px; margin-bottom: 20px;
-      box-shadow: 0 2px 12px rgba(20,40,70,.06);
-    }
-    .card h2 {
-      font-size: 18px; color: var(--blue);
-      margin-bottom: 14px; padding-bottom: 8px;
-      border-bottom: 2px solid #e8eef5;
-    }
-    .grid { display: flex; flex-wrap: wrap; gap: 16px; }
-    .box { flex: 1 1 240px; }
-    .skill { display: inline-block; background: #eaf1f9; color: var(--blue);
-      border-radius: 8px; padding: 4px 12px; margin: 4px 6px 0 0; font-size: 13px; }
-    a { color: #2a5da8; text-decoration: none; }
-    .foot { text-align: center; color: var(--grey); font-size: 13px; margin-top: 8px; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>罗佳文 · 前端开发实习生（FDE）</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#f4f7fa;color:#1a2b3c;line-height:1.7;padding:24px}
+.w{max-width:640px;margin:0 auto}
+.h{background:linear-gradient(135deg,#1f4e79,#2a5da8);color:#fff;border-radius:18px;padding:36px 28px;text-align:center}
+.h h1{font-size:30px;letter-spacing:2px}
+.h p{margin-top:10px;opacity:.93;font-size:14px}
+.b{display:block;margin-top:16px;padding:16px;border-radius:12px;text-decoration:none;font-weight:700;font-size:16px}
+.b1{background:#fff;color:#1f4e79}
+.b2{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.c{background:#fff;border-radius:14px;padding:22px;margin-top:18px;box-shadow:0 2px 12px rgba(20,40,70,.06)}
+.c h2{font-size:16px;color:#1f4e79;margin-bottom:10px}
+.c li{margin:6px 0 6px 18px;font-size:14px}
+.s{display:inline-block;background:#eaf1f9;color:#1f4e79;border-radius:8px;padding:3px 11px;margin:4px 6px 0 0;font-size:12px}
+.f{text-align:center;color:#636e78;font-size:12px;margin-top:16px}
+a{color:#2a5da8}
+</style>
 </head>
 <body>
-  <div class="wrap">
+<div class="w">
 
-    <header class="hero">
-      <h1>罗佳文</h1>
-      <p>前端开发工程师（FDE）实习生 · AI 智能体驱动的开发实践者</p>
-      <div>
-        <span class="tag">HTML / CSS</span>
-        <span class="tag">JavaScript（学习中）</span>
-        <span class="tag">AI 辅助开发</span>
-        <span class="tag">Prompt Engineering</span>
-      </div>
-    </header>
+<div class="h">
+<h1>罗佳文</h1>
+<p>前端开发工程师（FDE）实习生 · 2027 届<br>AI 智能体驱动的开发实践者</p>
+<a class="b b1" href="./prompt-builder/">进入交互 Demo · AI 提示词生成器 →</a>
+<a class="b b2" href="#more">查看项目与技术栈 ↓</a>
+</div>
 
-    <section class="card">
-      <h2>关于我</h2>
-      <p>电气工程及其自动化专业本科生，系统修读 C、Java。擅长用 AI 智能体完成「需求拆解 → Prompt 编写 → 代码生成与纠错 → 结果验证」的完整协作流程，正在向专业前端开发工程师方向持续进阶。</p>
-    </section>
+<div class="c" id="more">
+<h2>项目实践</h2>
+<ul>
+<li><a href="./prompt-builder/"><b>AI 提示词生成器</b></a>：交互式工具，动态生成结构化 Prompt；练习事件监听与 DOM 操作。</li>
+<li><b>本页（个人主页）</b>：响应式布局，练习 HTML 语义化与 CSS Flex/渐变/媒体查询。</li>
+<li><b>闲鱼数字商品经营</b>：独立运营两年，营业额 3 万+，AI 辅助文案与客服。</li>
+</ul>
+</div>
 
-    <section class="card">
-      <h2>技术栈</h2>
-      <div class="grid">
-        <div class="box">
-          <h3 style="color:#1f4e79; font-size:15px; margin-bottom:8px;">语言</h3>
-          <span class="skill">C</span><span class="skill">Java</span>
-          <span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span>
-        </div>
-        <div class="box">
-          <h3 style="color:#1f4e79; font-size:15px; margin-bottom:8px;">工具 & AI</h3>
-          <span class="skill">Git</span><span class="skill">VS Code</span>
-          <span class="skill">DeepSeek</span><span class="skill">Copilot</span>
-          <span class="skill">Cursor</span>
-        </div>
-      </div>
-    </section>
+<div class="c">
+<h2>技术栈</h2>
+<span class="s">C</span><span class="s">Java</span><span class="s">HTML</span><span class="s">CSS</span><span class="s">JavaScript</span><span class="s">Git</span><span class="s">VS Code</span><span class="s">DeepSeek</span><span class="s">Copilot</span><span class="s">Cursor</span>
+<p style="margin-top:12px;font-size:14px">擅长用 AI 智能体完成「需求拆解 → Prompt 编写 → 代码生成与纠错 → 结果验证」全流程。</p>
+</div>
 
-    <section class="card">
-      <h2>实践项目</h2>
-      <ul style="padding-left: 20px;">
-        <li><strong>AI 提示词生成器</strong> —— 一个交互式前端小工具，按场景与需求动态生成结构化 Prompt，练习 JavaScript 事件与 DOM 操作。</li>
-        <li><strong>个人主页</strong> —— 响应式个人介绍页，练习 HTML 语义化与 CSS 布局。</li>
-        <li><strong>闲鱼数字商品经营</strong> —— 独立运营两年，营业额 3 万+，运用 AI 辅助文案与客服。</li>
-      </ul>
-    </section>
+<div class="c">
+<h2>联系方式</h2>
+<p style="font-size:14px">电话：137-0739-9175　｜　邮箱：<a href="mailto:844504417@qq.com">844504417@qq.com</a>　｜　现居：南京</p>
+</div>
 
-    <section class="card">
-      <h2>联系方式</h2>
-      <p>电话：137-0739-9175　｜　邮箱：<a href="mailto:844504417@qq.com">844504417@qq.com</a>　｜　现居：南京</p>
-    </section>
-
-    <p class="foot">© 2026 罗佳文 · 用 AI 辅助搭建的个人项目练习</p>
-  </div>
+<p class="f">© 2026 罗佳文 · 用 AI 辅助搭建</p>
+</div>
 </body>
 </html>
