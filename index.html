@@ -15,11 +15,19 @@ body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;backgr
 .b1{background:#fff;color:#1f4e79}
 .b2{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.5)}
 .c{background:#fff;border-radius:14px;padding:22px;margin-top:18px;box-shadow:0 2px 12px rgba(20,40,70,.06)}
-.c h2{font-size:16px;color:#1f4e79;margin-bottom:10px}
+.c h2{font-size:16px;color:#1f4e79;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid #e8eef5}
 .c li{margin:6px 0 6px 18px;font-size:14px}
 .s{display:inline-block;background:#eaf1f9;color:#1f4e79;border-radius:8px;padding:3px 11px;margin:4px 6px 0 0;font-size:12px}
 .f{text-align:center;color:#636e78;font-size:12px;margin-top:16px}
 a{color:#2a5da8}
+.skg{display:flex;flex-wrap:wrap;gap:12px}
+.skb{flex:1 1 250px;background:#f7fafd;border:1px solid #e5eef7;border-radius:12px;padding:14px}
+.skb h3{font-size:13px;color:#1f4e79;margin:0 0 8px;font-weight:700}
+.skb .s{margin:3px 5px 0 0}
+.skc{flex:1 1 250px;background:#1f4e79;border-radius:12px;padding:14px;color:#fff}
+.skc h3{color:#fff;margin:0 0 6px}
+.skc .s{background:rgba(255,255,255,.16);color:#fff}
+.note2{font-size:12.5px;color:#636e78;margin-top:12px;line-height:1.6}
 </style>
 </head>
 <body>
@@ -43,8 +51,31 @@ a{color:#2a5da8}
 
 <div class="c">
 <h2>技能</h2>
-<span class="s">DeepSeek</span><span class="s">Claude</span><span class="s">Cursor</span><span class="s">Prompt 工程</span><span class="s">Excel</span><span class="s">C</span><span class="s">Java</span><span class="s">HTML/CSS</span><span class="s">Git</span>
-<p style="margin-top:12px;font-size:14px">擅长用 AI 完成「需求拆解 → 方案生成 → 动手验证」全流程：把客户模糊的说法问成可执行的事，再把它做出来。</p>
+<div class="skg">
+
+  <div class="skc">
+    <h3>★ AI 智能体（我的强项）</h3>
+    <span class="s">多模型并用</span><span class="s">Prompt 设计</span><span class="s">需求拆解</span><span class="s">AI 生成代码</span><span class="s">纠错追问</span><span class="s">结果验证</span><span class="s">文档自动化</span>
+    <p style="font-size:13px;margin-top:10px;opacity:.95">能把一句模糊的需求，变成 AI 能执行的任务，再判断它做得对不对。</p>
+  </div>
+
+  <div class="skb">
+    <h3>办公与数据</h3>
+    <span class="s">Excel 整理</span><span class="s">报表制作</span><span class="s">Word / PPT</span><span class="s">Markdown</span>
+  </div>
+
+  <div class="skb">
+    <h3>现场与沟通</h3>
+    <span class="s">需求访谈</span><span class="s">现场演示</span><span class="s">异议处理</span><span class="s">记录整理</span>
+  </div>
+
+  <div class="skb">
+    <h3>编程基础（会看会改，不冒充精通）</h3>
+    <span class="s">C</span><span class="s">Java</span><span class="s">HTML / CSS</span><span class="s">Git</span><span class="s">VS Code</span>
+  </div>
+
+</div>
+<p class="note2">前端开发我还在学，不敢说精通；但"用 AI 把想法做出来、再自己验一遍"这件事，我每天都在练——这个站点就是这么来的。</p>
 </div>
 
 <div class="c">
@@ -52,7 +83,7 @@ a{color:#2a5da8}
 <p style="font-size:14px">电话：137-0739-9175　｜　邮箱：<a href="mailto:844504417@qq.com">844504417@qq.com</a>　｜　现居：南京</p>
 </div>
 
-<p class="f">© 2026 罗佳文</p>
+<p class="f">© 2026 罗佳文 · 用 AI 辅助搭建</p>
 </div>
 </body>
 </html>
